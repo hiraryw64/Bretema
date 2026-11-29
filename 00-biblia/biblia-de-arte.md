@@ -1,0 +1,6 @@
+## 1. Visión general
+
+Brétema es un juego de autoexploración que representa el desconocimiento de uno mismo a través de la niebla. Se busca que sea algo inicialmente de estilo más oscuro y que progresivamente se muestre de manera más acogedora. En función se vaya avanzando aparecerán una serie de puzzles que dotarán al personaje jugable de nuevas mecánicas. La meta final es superar todos los desafíos y desbloquear el mapa por completo.
+
+### Argumento
+Una pequeña farera despierta en un faro rodeado por completo de niebla. Pronto descubre que el sitio en el que se encuentra no es "normal" y que su misión es traer de vuelta la luz a su pequeño mundo. Deberá avanzar por la niebla con una lámpara portátil como único instrumento útil. No tardará en descubrir de que la niebla representa a su miedo y los desafíos que encuentre escondidos en ella son una representación de sus miedos e inseguridades. Para que la niebla se vaya y la luz vuelva a cubrir su mundo, debe descubrirse a sí misma, enfrentarse a sus miedos y aceptarse.
